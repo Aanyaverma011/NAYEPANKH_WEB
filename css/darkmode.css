@@ -1,0 +1,9 @@
+/* Explicit Dark Overrides handles seamless transitions */
+.dark body {
+    background-color: #0B132B;
+    color: #E2E8F0;
+}
+.dark .sticky-header-active {
+    box-shadow: 0 4px 25px -5px rgba(0, 0, 0, 0.5);
+    background-color: rgba(11, 19, 43, 0.95);
+}

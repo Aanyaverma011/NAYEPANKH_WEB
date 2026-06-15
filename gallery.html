@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Impact Media Gallery | NayePankh Foundation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: { brand: { orange: '#FF6B35', blue: '#004E64', teal: '#25A18E', darkbg: '#0B132B', darksurface: '#1C2541' } }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/darkmode.css">
+</head>
+<body class="bg-slate-50 text-gray-800 dark:bg-brand-darkbg dark:text-slate-200 min-h-screen flex flex-col">
+
+    <!-- Navigation Block -->
+    <header class="sticky top-0 z-50 bg-white/90 dark:bg-brand-darkbg/90 backdrop-blur-md shadow-sm">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="flex items-center space-x-3">
+                <div class="bg-brand-orange text-white p-2 rounded-full"><i class="fa-solid fa-feather-pointed"></i></div>
+                <span class="text-xl font-bold bg-gradient-to-r from-brand-blue to-brand-teal bg-clip-text text-transparent dark:from-white dark:to-slate-400">NayePankh</span>
+            </a>
+            <nav class="hidden md:flex items-center space-x-8 font-medium">
+                <a href="index.html" class="hover:text-brand-orange transition-colors">Home</a>
+                <a href="about.html" class="hover:text-brand-orange transition-colors">About Us</a>
+                <a href="internships.html" class="hover:text-brand-orange transition-colors">Internships</a>
+                <a href="events.html" class="hover:text-brand-orange transition-colors">Events</a>
+                <a href="gallery.html" class="text-brand-orange">Gallery</a>
+                <a href="blog.html" class="hover:text-brand-orange transition-colors">Blog</a>
+                <a href="contact.html" class="hover:text-brand-orange transition-colors">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="flex-grow py-12 container mx-auto px-6 max-w-6xl">
+        <div class="text-center space-y-2 mb-12">
+            <h1 class="text-3xl font-extrabold text-brand-blue dark:text-white">Impact Media Archive</h1>
+            <p class="text-sm text-gray-500 dark:text-slate-400">A visual look into our student networks and local community projects across India.</p>
+        </div>
+
+        <!-- Filter Action Rows -->
+        <div class="flex flex-wrap justify-center gap-3 mb-10">
+            <button class="filter-btn bg-brand-orange text-white px-5 py-2 rounded-xl text-xs font-bold shadow" data-filter="all">All Field Records</button>
+            <button class="filter-btn bg-white dark:bg-brand-darksurface text-gray-600 dark:text-slate-300 px-5 py-2 rounded-xl text-xs font-bold border dark:border-gray-800" data-filter="edu">Education</button>
+            <button class="filter-btn bg-white dark:bg-brand-darksurface text-gray-600 dark:text-slate-300 px-5 py-2 rounded-xl text-xs font-bold border dark:border-gray-800" data-filter="drives">Drives & Camps</button>
+            <button class="filter-btn bg-white dark:bg-brand-darksurface text-gray-600 dark:text-slate-300 px-5 py-2 rounded-xl text-xs font-bold border dark:border-gray-800" data-filter="team">Intern Strategy</button>
+        </div>
+
+        <!-- Gallery Frame Grid (10 Distinct Image Items) -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6" id="gallery-wrapper">
+            
+            <!-- Item 1 -->
+            <div class="gallery-item overflow-hidden rounded-2xl shadow-sm border dark:border-gray-800 bg-white dark:bg-brand-darksurface group" data-category="edu">
+                <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=400&q=80" class="w-full h-48 object-cover transition-transform duration-500 group-hover:scale-105" alt="Classroom Access">
+                <div class="p-3"><p class="text-xs font-bold text-gray-700 dark:text-slate-300">Rural Literacy Infrastructure</p></div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="gallery-item overflow-hidden rounded-2xl shadow-sm border dark:border-gray-800 bg-white dark:bg-brand-darksurface group" data-category="drives">
+                <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=400&q=80" class="w-full h-48 object-cover transition-transform duration-500 group-hover:scale-105" alt="Distribution Campaign">
+                <div class="p-3"><p class="text-xs font-bold text-gray-700 dark:text-slate-300">Resource Package Distribution</p></div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="gallery-item overflow-hidden rounded-2xl shadow-sm border dark:border-gray-800 bg-white dark:bg-brand-darksurface group" data-category="team">
+                <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=400&q=80" class="w-full h-48 object-cover transition-transform duration-500 group-hover:scale-105" alt="Peer Hackathon">
+                <div class="p-3"><p class="text-xs font-bold text-gray-700 dark:text-slate-300">Student Team Alignment</p></div>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="gallery-item overflow-hidden rounded-2xl shadow-sm border dark:border-gray-800 bg-white dark:bg-brand-darksurface group" data-category="edu">
+                <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=400&q=80" class="w-full h-48 object-cover transition-transform duration-500 group-hover:scale-105" alt="Interactive Mentoring">
+                <div class="p-3"><p class="text-xs font-bold text-gray-700 dark:text-slate-300">Primary Level Science Circles</p></div>
+            </div>
+
+            <!-- Item 5 -->
+            <div class="gallery-item overflow-hidden rounded-2xl shadow-sm border dark:border-gray-800 bg-white dark:bg-brand-darksurface group" data-category="drives">
+                <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=400&q=80" class="w-full h-48 object-cover transition-transform duration-500 group-hover:scale-105" alt="Environment Actions">
+                <div class="p-3"><p class="text-xs font-bold text-gray-700 dark:text-slate-300">Waste Management Setup</p></div>
+            </div>
+
+            <!-- Item 6 -->
+            <div class="gallery-item overflow-hidden rounded-2xl shadow-sm border dark:border-gray-800 bg-white dark:bg-brand-darksurface group" data-category="team">
+                <img src="https://images.unsplash.com/photo-1531538606174-0f90ff5dce83?auto=format&fit=crop&w=400&q=80" class="w-full h-48 object-cover transition-transform duration-500 group-hover:scale-105" alt="Operations Board">
+                <div class="p-3"><p class="text-xs font-bold text-gray-700 dark:text-slate-300">Regional Lead Mapping</p></div>
+            </div>
+
+            <!-- Item 7 -->
+            <div class="gallery-item overflow-hidden rounded-2xl shadow-sm border dark:border-gray-800 bg-white dark:bg-brand-darksurface group" data-category="edu">
+                <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=400&q=80" class="w-full h-48 object-cover transition-transform duration-500 group-hover:scale-105" alt="Basic Labs">
+                <div class="p-3"><p class="text-xs font-bold text-gray-700 dark:text-slate-300">Digital Interface Basics</p></div>
+            </div>
+
+            <!-- Item 8 -->
+            <div class="gallery-item overflow-hidden rounded-2xl shadow-sm border dark:border-gray-800 bg-white dark:bg-brand-darksurface group" data-category="drives">
+                <img src="https://images.unsplash.com/photo-1469571486040-af250c558d53?auto=format&fit=crop&w=400&q=80" class="w-full h-48 object-cover transition-transform duration-500 group-hover:scale-105" alt="Aid Distribution">
+                <div class="p-3"><p class="text-xs font-bold text-gray-700 dark:text-slate-300">Localized Support Logistics</p></div>
+            </div>
+
+            <!-- Item 9 -->
+            <div class="gallery-item overflow-hidden rounded-2xl shadow-sm border dark:border-gray-800 bg-white dark:bg-brand-darksurface group" data-category="team">
+                <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=400&q=80" class="w-full h-48 object-cover transition-transform duration-500 group-hover:scale-105" alt="Tech Mentorship">
+                <div class="p-3"><p class="text-xs font-bold text-gray-700 dark:text-slate-300">Code Optimization Review</p></div>
+            </div>
+
+            <!-- Item 10 -->
+            <div class="gallery-item overflow-hidden rounded-2xl shadow-sm border dark:border-gray-800 bg-white dark:bg-brand-darksurface group" data-category="edu">
+                <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=400&q=80" class="w-full h-48 object-cover transition-transform duration-500 group-hover:scale-105" alt="Happy Class">
+                <div class="p-3"><p class="text-xs font-bold text-gray-700 dark:text-slate-300">Community Study Hubs</p></div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="bg-gray-950 text-slate-500 py-6 text-center text-xs border-t border-gray-900">
+        <p>&copy; 2026 NayePankh Foundation. Transparent visual proof of grassroots development.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/gallery.js"></script>
+</body>
+</html>

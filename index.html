@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NayePankh Foundation | Empowering Youth</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        brand: { orange: '#FF6B35', blue: '#004E64', teal: '#25A18E', darkbg: '#0B132B', darksurface: '#1C2541' }
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/darkmode.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body class="bg-slate-50 text-gray-800 dark:bg-brand-darkbg dark:text-slate-200 flex flex-col min-h-screen transition-colors duration-300">
+
+    <header class="sticky top-0 z-50 bg-white/90 dark:bg-brand-darkbg/90 backdrop-blur-md shadow-sm">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="flex items-center space-x-3">
+                <div class="bg-brand-orange text-white p-2 rounded-full"><i class="fa-solid fa-feather-pointed"></i></div>
+                <span class="text-xl font-bold bg-gradient-to-r from-brand-blue to-brand-teal bg-clip-text text-transparent dark:from-white dark:to-slate-400">NayePankh</span>
+            </a>
+            <nav class="hidden md:flex items-center space-x-8 font-medium">
+                <a href="index.html" class="text-brand-orange">Home</a>
+                <a href="about.html" class="hover:text-brand-orange transition-colors">About Us</a>
+                <a href="internships.html" class="hover:text-brand-orange transition-colors">Internships</a>
+                <a href="events.html" class="hover:text-brand-orange transition-colors">Events</a>
+                <a href="gallery.html" class="hover:text-brand-orange transition-colors">Gallery</a>
+                <a href="blog.html" class="hover:text-brand-orange transition-colors">Blog</a>
+                <a href="contact.html" class="hover:text-brand-orange transition-colors">Contact</a>
+                <button id="theme-toggle" class="text-xl text-gray-600 dark:text-yellow-400 focus:outline-none"><i class="fa-solid fa-moon"></i></button>
+            </nav>
+            <button id="menu-btn" class="md:hidden text-2xl"><i class="fa-solid fa-bars"></i></button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white dark:bg-brand-darksurface px-6 py-4 space-y-3 absolute w-full left-0 border-t dark:border-gray-800 shadow-xl">
+            <a href="index.html" class="block text-brand-orange">Home</a>
+            <a href="about.html" class="block">About Us</a>
+            <a href="internships.html" class="block">Internships</a>
+            <a href="events.html" class="block">Events</a>
+            <a href="gallery.html" class="block">Gallery</a>
+            <a href="blog.html" class="block">Blog</a>
+            <a href="contact.html" class="block">Contact</a>
+        </div>
+    </header>
+
+    <main class="flex-grow">
+        <section class="relative bg-gradient-to-br from-slate-900 via-brand-blue to-slate-900 text-white py-28 overflow-hidden">
+            <div class="container mx-auto px-6 grid md:grid-cols-2 gap-12 items-center relative z-10">
+                <div class="space-y-6 slide-up">
+                    <span class="bg-brand-orange/20 text-brand-orange px-4 py-1.5 rounded-full text-sm font-semibold uppercase tracking-wider">Student-Led & Impact Driven</span>
+                    <h1 class="text-4xl md:text-6xl font-extrabold leading-tight">Giving Wings To <br><span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-orange to-amber-400">Student Potential</span></h1>
+                    <p class="text-slate-300 text-lg">We design beginner-friendly ecosystems that help micro-talents scale up without dealing with unrealistic expectations.</p>
+                    <div class="flex gap-4"><a href="internships.html" class="bg-brand-orange hover:bg-orange-600 px-6 py-3 rounded-xl font-bold shadow-lg transition-transform hover:-translate-y-0.5">Explore Internships</a></div>
+                </div>
+                <div class="hidden md:block fade-in"><img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=600&q=80" class="rounded-3xl shadow-2xl border border-white/10" alt="Students"></div>
+            </div>
+        </section>
+
+        <section class="bg-white dark:bg-brand-darksurface py-12 border-b dark:border-gray-800 shadow-sm">
+            <div class="container mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div><p class="text-4xl font-black text-brand-blue dark:text-brand-orange counter" data-target="5000">0</p><p class="text-sm text-gray-500 uppercase tracking-widest mt-1">Students Guided</p></div>
+                <div><p class="text-4xl font-black text-brand-orange counter" data-target="120">0</p><p class="text-sm text-gray-500 uppercase tracking-widest mt-1">Campaigns Managed</p></div>
+                <div><p class="text-4xl font-black text-brand-blue dark:text-brand-teal counter" data-target="25">0</p><p class="text-sm text-gray-500 uppercase tracking-widest mt-1">States Covered</p></div>
+                <div><p class="text-4xl font-black text-brand-teal counter" data-target="100">0</p><p class="text-sm text-gray-500 uppercase tracking-widest mt-1">Percent Empowered</p></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-950 text-slate-400 py-8 border-t border-gray-900 text-center text-sm">
+        <p>&copy; 2026 NayePankh Foundation. Passionately built for continuous change.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/counter.js"></script>
+</body>
+</html>

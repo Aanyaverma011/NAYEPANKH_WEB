@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Active Campaigns Timeline | NayePankh Foundation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: { brand: { orange: '#FF6B35', blue: '#004E64', teal: '#25A18E', darkbg: '#0B132B', darksurface: '#1C2541' } }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/darkmode.css">
+</head>
+<body class="bg-slate-50 text-gray-800 dark:bg-brand-darkbg dark:text-slate-200 min-h-screen flex flex-col">
+
+    <!-- Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-white/90 dark:bg-brand-darkbg/90 backdrop-blur-md shadow-sm">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="flex items-center space-x-3">
+                <div class="bg-brand-orange text-white p-2 rounded-full"><i class="fa-solid fa-feather-pointed"></i></div>
+                <span class="text-xl font-bold bg-gradient-to-r from-brand-blue to-brand-teal bg-clip-text text-transparent dark:from-white dark:to-slate-400">NayePankh</span>
+            </a>
+            <nav class="hidden md:flex items-center space-x-8 font-medium">
+                <a href="index.html" class="hover:text-brand-orange transition-colors">Home</a>
+                <a href="about.html" class="hover:text-brand-orange transition-colors">About Us</a>
+                <a href="internships.html" class="hover:text-brand-orange transition-colors">Internships</a>
+                <a href="events.html" class="text-brand-orange">Events</a>
+                <a href="gallery.html" class="hover:text-brand-orange transition-colors">Gallery</a>
+                <a href="blog.html" class="hover:text-brand-orange transition-colors">Blog</a>
+                <a href="contact.html" class="hover:text-brand-orange transition-colors">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Timeline Wrapper -->
+    <main class="flex-grow py-16 container mx-auto px-6 max-w-4xl space-y-8">
+        <div class="text-center space-y-2 mb-12">
+            <h1 class="text-3xl font-extrabold text-brand-blue dark:text-white">National Impact Timelines</h1>
+            <p class="text-sm text-gray-500 dark:text-slate-400">Real-time schedule of active field operations and digital transformation drives.</p>
+        </div>
+
+        <!-- Timeline Track Grid -->
+        <div class="space-y-6">
+            
+            <!-- Event 1 -->
+            <div class="flex flex-col md:flex-row bg-white dark:bg-brand-darksurface rounded-2xl border dark:border-gray-800 overflow-hidden shadow-sm">
+                <div class="md:w-1/4 bg-brand-orange text-white p-6 flex flex-col justify-center items-center text-center">
+                    <span class="text-3xl font-black">20</span><span class="text-xs uppercase tracking-widest font-bold">Jun 2026</span>
+                </div>
+                <div class="p-6 md:w-3/4 space-y-2">
+                    <span class="text-xs font-bold text-brand-teal uppercase tracking-wider">Education Operations</span>
+                    <h3 class="text-lg font-bold text-gray-900 dark:text-white">Pankh Kit Distribution Drive</h3>
+                    <p class="text-xs text-gray-600 dark:text-slate-400">Distributing custom stationary packs and baseline reading aids across localized urban shelters.</p>
+                </div>
+            </div>
+
+            <!-- Event 2 -->
+            <div class="flex flex-col md:flex-row bg-white dark:bg-brand-darksurface rounded-2xl border dark:border-gray-800 overflow-hidden shadow-sm">
+                <div class="md:w-1/4 bg-brand-blue text-white p-6 flex flex-col justify-center items-center text-center">
+                    <span class="text-3xl font-black">28</span><span class="text-xs uppercase tracking-widest font-bold">Jun 2026</span>
+                </div>
+                <div class="p-6 md:w-3/4 space-y-2">
+                    <span class="text-xs font-bold text-amber-500 uppercase tracking-wider">Skill Seminar</span>
+                    <h3 class="text-lg font-bold text-gray-900 dark:text-white">Digital Onboarding for Tier-3 Youth</h3>
+                    <p class="text-xs text-gray-600 dark:text-slate-400">An interactive setup focused on teaching foundational computing and modern cloud interface basics to beginners.</p>
+                </div>
+            </div>
+
+            <!-- Event 3 -->
+            <div class="flex flex-col md:flex-row bg-white dark:bg-brand-darksurface rounded-2xl border dark:border-gray-800 overflow-hidden shadow-sm">
+                <div class="md:w-1/4 bg-brand-teal text-white p-6 flex flex-col justify-center items-center text-center">
+                    <span class="text-3xl font-black">04</span><span class="text-xs uppercase tracking-widest font-bold">Jul 2026</span>
+                </div>
+                <div class="p-6 md:w-3/4 space-y-2">
+                    <span class="text-xs font-bold text-brand-orange uppercase tracking-wider">Awareness Campaign</span>
+                    <h3 class="text-lg font-bold text-gray-900 dark:text-white">Community Health & Sanitation Circulars</h3>
+                    <p class="text-xs text-gray-600 dark:text-slate-400">Student interns collaborate with local healthcare experts to run informational workshops in resource-stressed clusters.</p>
+                </div>
+            </div>
+
+            <!-- Event 4 -->
+            <div class="flex flex-col md:flex-row bg-white dark:bg-brand-darksurface rounded-2xl border dark:border-gray-800 overflow-hidden shadow-sm">
+                <div class="md:w-1/4 bg-slate-800 text-white p-6 flex flex-col justify-center items-center text-center">
+                    <span class="text-3xl font-black">12</span><span class="text-xs uppercase tracking-widest font-bold">Jul 2026</span>
+                </div>
+                <div class="p-6 md:w-3/4 space-y-2">
+                    <span class="text-xs font-bold text-brand-teal uppercase tracking-wider">Internal Mentorship</span>
+                    <h3 class="text-lg font-bold text-gray-900 dark:text-white">Intern-to-Intern Design Review</h3>
+                    <p class="text-xs text-gray-600 dark:text-slate-400">A friendly internal forum where working interns showcase ongoing platform features and receive direct, constructive peer feedback.</p>
+                </div>
+            </div>
+
+            <!-- Event 5 -->
+            <div class="flex flex-col md:flex-row bg-white dark:bg-brand-darksurface rounded-2xl border dark:border-gray-800 overflow-hidden shadow-sm">
+                <div class="md:w-1/4 bg-brand-orange text-white p-6 flex flex-col justify-center items-center text-center">
+                    <span class="text-3xl font-black">19</span><span class="text-xs uppercase tracking-widest font-bold">Jul 2026</span>
+                </div>
+                <div class="p-6 md:w-3/4 space-y-2">
+                    <span class="text-xs font-bold text-blue-500 uppercase tracking-wider">Social Impact</span>
+                    <h3 class="text-lg font-bold text-gray-900 dark:text-white">Green Wings Environmental Drive</h3>
+                    <p class="text-xs text-gray-600 dark:text-slate-400">Localized community clean-ups and urban waste segregation awareness drives across 10+ college chapters synchronously.</p>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="bg-gray-950 text-slate-500 py-6 text-center text-xs border-t border-gray-900">
+        <p>&copy; 2026 NayePankh Foundation. Transparent community tracking pipelines.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

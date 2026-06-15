@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Our Mission | NayePankh Foundation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: { brand: { orange: '#FF6B35', blue: '#004E64', teal: '#25A18E', darkbg: '#0B132B', darksurface: '#1C2541' } }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/darkmode.css">
+</head>
+<body class="bg-slate-50 text-gray-800 dark:bg-brand-darkbg dark:text-slate-200 min-h-screen flex flex-col">
+    
+    <!-- Navigation Hub -->
+    <header class="sticky top-0 z-50 bg-white/90 dark:bg-brand-darkbg/90 backdrop-blur-md shadow-sm">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="flex items-center space-x-3">
+                <div class="bg-brand-orange text-white p-2 rounded-full"><i class="fa-solid fa-feather-pointed"></i></div>
+                <span class="text-xl font-bold bg-gradient-to-r from-brand-blue to-brand-teal bg-clip-text text-transparent dark:from-white dark:to-slate-400">NayePankh</span>
+            </a>
+            <nav class="hidden md:flex items-center space-x-8 font-medium">
+                <a href="index.html" class="hover:text-brand-orange transition-colors">Home</a>
+                <a href="about.html" class="text-brand-orange">About Us</a>
+                <a href="internships.html" class="hover:text-brand-orange transition-colors">Internships</a>
+                <a href="events.html" class="hover:text-brand-orange transition-colors">Events</a>
+                <a href="gallery.html" class="hover:text-brand-orange transition-colors">Gallery</a>
+                <a href="blog.html" class="hover:text-brand-orange transition-colors">Blog</a>
+                <a href="contact.html" class="hover:text-brand-orange transition-colors">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="flex-grow py-16 container mx-auto px-6 max-w-5xl space-y-20">
+        <!-- Section 1: Philosophy Vision -->
+        <section class="text-center space-y-4">
+            <span class="text-xs font-bold tracking-widest text-brand-orange uppercase">Our Manifesto</span>
+            <h1 class="text-4xl md:text-5xl font-black text-brand-blue dark:text-white">Democratizing Student Opportunities</h1>
+            <p class="text-gray-600 dark:text-slate-300 text-lg max-w-3xl mx-auto leading-relaxed">
+                Many modern spaces trap young students in a paradox: requiring experience just to land an entry-level platform. At NayePankh, we intentionally break that loop. We built a framework structured around intentional, safe experimentation.
+            </p>
+        </section>
+
+        <!-- Section 2: Core Focus Areas (Grid) -->
+        <section class="grid md:grid-cols-3 gap-8">
+            <div class="bg-white dark:bg-brand-darksurface p-8 rounded-2xl border dark:border-gray-800 space-y-4 shadow-sm">
+                <div class="text-brand-orange text-2xl"><i class="fa-solid fa-graduation-cap"></i></div>
+                <h3 class="text-xl font-bold text-gray-900 dark:text-white">Practical Literacy</h3>
+                <p class="text-sm text-gray-500 dark:text-slate-400 leading-relaxed">Taking real digital modules and educational supplies straight to marginalized community junctions where classroom access is non-existent.</p>
+            </div>
+            <div class="bg-white dark:bg-brand-darksurface p-8 rounded-2xl border dark:border-gray-800 space-y-4 shadow-sm">
+                <div class="text-brand-teal text-2xl"><i class="fa-solid fa-cubes"></i></div>
+                <h3 class="text-xl font-bold text-gray-900 dark:text-white">Skill Agility</h3>
+                <p class="text-sm text-gray-500 dark:text-slate-400 leading-relaxed">Letting students dive headfirst into operations management, frontend development, social storytelling, and dynamic asset tracking pipelines.</p>
+            </div>
+            <div class="bg-white dark:bg-brand-darksurface p-8 rounded-2xl border dark:border-gray-800 space-y-4 shadow-sm">
+                <div class="text-blue-500 text-2xl"><i class="fa-solid fa-users-viewfinder"></i></div>
+                <h3 class="text-xl font-bold text-gray-900 dark:text-white">Empathetic Leadership</h3>
+                <p class="text-sm text-gray-500 dark:text-slate-400 leading-relaxed">Creating room for young leaders to manage projects directly, finding how small technical efforts translate cleanly to community impact.</p>
+            </div>
+        </section>
+
+        <!-- Section 3: The Journey & Background -->
+        <section class="bg-white dark:bg-brand-darksurface rounded-3xl p-8 md:p-12 border dark:border-gray-800 grid md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-4">
+                <h2 class="text-2xl font-bold text-brand-blue dark:text-white">Designed for Learning over Perfection</h2>
+                <p class="text-sm text-gray-600 dark:text-slate-400 leading-relaxed">
+                    We recognize that mistakes are a core part of building actual technical competence. Our program structures don't punish missteps; instead, they focus on your capacity to refine, iterate, and carry tasks to completion alongside peer student mentors.
+                </p>
+                <blockquote class="border-l-4 border-brand-orange pl-4 text-xs italic text-gray-500 dark:text-slate-400">
+                    "Every single student deserves a secure container to explore what they are truly capable of, completely free from artificial industrial gatekeeping."
+                </blockquote>
+            </div>
+            <div>
+                <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=600&q=80" alt="Collaboration" class="rounded-2xl shadow-md">
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-950 text-slate-500 py-6 text-center text-xs border-t border-gray-900">
+        <p>&copy; 2026 NayePankh Foundation. Engineered for inclusive student development.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

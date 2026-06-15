@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Infrastructure | NayePankh</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>tailwind.config = { darkMode: 'class', theme: { extend: { colors: { brand: { orange: '#FF6B35', blue: '#004E64', teal: '#25A18E', darkbg: '#0B132B', darksurface: '#1C2541' } } } } }</script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/darkmode.css">
+</head>
+<body class="bg-slate-50 text-gray-800 dark:bg-brand-darkbg dark:text-slate-200 min-h-screen flex flex-col">
+    <main class="flex-grow py-16 container mx-auto px-6 max-w-4xl">
+        <h2 class="text-3xl font-extrabold text-brand-blue dark:text-white text-center mb-12">Connect With Our Hub</h2>
+        <div class="grid md:grid-cols-2 gap-12">
+            <div class="space-y-6">
+                <h3 class="text-xl font-bold">Headquarters Contact Mapping</h3>
+                <div class="flex items-center space-x-4"><div class="text-brand-orange text-xl"><i class="fa-solid fa-location-dot"></i></div><div><p class="font-semibold text-sm">Pan India Operations</p><p class="text-xs text-gray-500">Lucknow, Uttar Pradesh, India</p></div></div>
+                <div class="flex items-center space-x-4"><div class="text-brand-teal text-xl"><i class="fa-solid fa-envelope"></i></div><div><p class="font-semibold text-sm">Electronic Inquiries</p><p class="text-xs text-gray-500">contact@nayepankh.org</p></div></div>
+            </div>
+            <form id="contactForm" class="space-y-4 bg-white dark:bg-brand-darksurface p-6 rounded-2xl border dark:border-gray-800">
+                <div><label class="block text-sm font-semibold mb-1">Message Stream</label><textarea id="msg-body" rows="4" required class="w-full px-4 py-2 rounded-xl border dark:border-gray-700 dark:bg-brand-darkbg focus:outline-none focus:ring-2 focus:ring-brand-teal"></textarea></div>
+                <button type="submit" class="w-full bg-brand-teal text-white py-2.5 rounded-xl font-bold">Transmit Message</button>
+            </form>
+        </div>
+    </main>
+    <script src="js/main.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/form.js"></script>
+</body>
+</html>

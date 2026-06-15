@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Youth Log - Thought Leadership | NayePankh Foundation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: { brand: { orange: '#FF6B35', blue: '#004E64', teal: '#25A18E', darkbg: '#0B132B', darksurface: '#1C2541' } }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/darkmode.css">
+</head>
+<body class="bg-slate-50 text-gray-800 dark:bg-brand-darkbg dark:text-slate-200 min-h-screen flex flex-col">
+
+    <!-- Navigation Hub -->
+    <header class="sticky top-0 z-50 bg-white/90 dark:bg-brand-darkbg/90 backdrop-blur-md shadow-sm">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="flex items-center space-x-3">
+                <div class="bg-brand-orange text-white p-2 rounded-full"><i class="fa-solid fa-feather-pointed"></i></div>
+                <span class="text-xl font-bold bg-gradient-to-r from-brand-blue to-brand-teal bg-clip-text text-transparent dark:from-white dark:to-slate-400">NayePankh</span>
+            </a>
+            <nav class="hidden md:flex items-center space-x-8 font-medium">
+                <a href="index.html" class="hover:text-brand-orange transition-colors">Home</a>
+                <a href="about.html" class="hover:text-brand-orange transition-colors">About Us</a>
+                <a href="internships.html" class="hover:text-brand-orange transition-colors">Internships</a>
+                <a href="events.html" class="hover:text-brand-orange transition-colors">Events</a>
+                <a href="gallery.html" class="hover:text-brand-orange transition-colors">Gallery</a>
+                <a href="blog.html" class="text-brand-orange">Blog</a>
+                <a href="contact.html" class="hover:text-brand-orange transition-colors">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="flex-grow py-12 container mx-auto px-6 max-w-5xl">
+        <div class="text-center space-y-2 mb-16">
+            <h1 class="text-3xl font-extrabold text-brand-blue dark:text-white">The Youth Log</h1>
+            <p class="text-sm text-gray-500 dark:text-slate-400">Insights, internal perspectives, and updates from the engine of NayePankh.</p>
+        </div>
+
+        <!-- 5 Balanced Article Grids -->
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <!-- Article 1 -->
+            <article class="bg-white dark:bg-brand-darksurface rounded-2xl border dark:border-gray-800 overflow-hidden shadow-sm flex flex-col hover:shadow-md transition-shadow">
+                <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=500&q=80" class="w-full h-44 object-cover" alt="Blog 1">
+                <div class="p-5 flex-grow space-y-2.5">
+                    <span class="text-xxs font-bold uppercase tracking-wider text-brand-orange">Culture Track</span>
+                    <h3 class="text-base font-bold leading-snug text-gray-900 dark:text-white">Why Micro-Internships Boost Student Confidence Early</h3>
+                    <p class="text-xs text-gray-500 dark:text-slate-400">How real task exposure completely removes entry barriers for college students who have never built live tools before.</p>
+                </div>
+            </article>
+
+            <!-- Article 2 -->
+            <article class="bg-white dark:bg-brand-darksurface rounded-2xl border dark:border-gray-800 overflow-hidden shadow-sm flex flex-col hover:shadow-md transition-shadow">
+                <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=500&q=80" class="w-full h-44 object-cover" alt="Blog 2">
+                <div class="p-5 flex-grow space-y-2.5">
+                    <span class="text-xxs font-bold uppercase tracking-wider text-brand-teal">Field Impact</span>
+                    <h3 class="text-base font-bold leading-snug text-gray-900 dark:text-white">Breaking Digital Divides in Tier-3 Learning Environments</h3>
+                    <p class="text-xs text-gray-500 dark:text-slate-400">A detailed look at how foundational, interactive computing kits reshape local opportunities for underserved schools.</p>
+                </div>
+            </article>
+
+            <!-- Article 3 -->
+            <article class="bg-white dark:bg-brand-darksurface rounded-2xl border dark:border-gray-800 overflow-hidden shadow-sm flex flex-col hover:shadow-md transition-shadow">
+                <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=500&q=80" class="w-full h-44 object-cover" alt="Blog 3">
+                <div class="p-5 flex-grow space-y-2.5">
+                    <span class="text-xxs font-bold uppercase tracking-wider text-blue-500">Mentorship Operations</span>
+                    <h3 class="text-base font-bold leading-snug text-gray-900 dark:text-white">Learning vs Perfection: Reconfiguring Student Goals</h3>
+                    <p class="text-xs text-gray-500 dark:text-slate-400">An explicit review of our application approach and why tracking consistent effort beats checking complex portfolios every time.</p>
+                </div>
+            </article>
+
+            <!-- Article 4 -->
+            <article class="bg-white dark:bg-brand-darksurface rounded-2xl border dark:border-gray-800 overflow-hidden shadow-sm flex flex-col hover:shadow-md transition-shadow">
+                <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=500&q=80" class="w-full h-44 object-cover" alt="Blog 4">
+                <div class="p-5 flex-grow space-y-2.5">
+                    <span class="text-xxs font-bold uppercase tracking-wider text-brand-orange">Logistics Blueprint</span>
+                    <h3 class="text-base font-bold leading-snug text-gray-900 dark:text-white">Optimizing Decentralized NGO Toolkits for Scale</h3>
+                    <p class="text-xs text-gray-500 dark:text-slate-400">How student managers track resource allocations across distinct metropolitan hubs with zero complex technical budgets.</p>
+                </div>
+            </article>
+
+            <!-- Article 5 -->
+            <article class="bg-white dark:bg-brand-darksurface rounded-2xl border dark:border-gray-800 overflow-hidden shadow-sm flex flex-col hover:shadow-md transition-shadow">
+                <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=500&q=80" class="w-full h-44 object-cover" alt="Blog 5">
+                <div class="p-5 flex-grow space-y-2.5">
+                    <span class="text-xxs font-bold uppercase tracking-wider text-brand-teal">Future Initiatives</span>
+                    <h3 class="text-base font-bold leading-snug text-gray-900 dark:text-white">The Power of Student-Led Regional Chapters</h3>
+                    <p class="text-xs text-gray-500 dark:text-slate-400">Exploring how small, connected college cohorts safely scale grassroots impact without heavy operational overhead.</p>
+                </div>
+            </article>
+
+        </div>
+    </main>
+
+    <footer class="bg-gray-950 text-slate-500 py-6 text-center text-xs border-t border-gray-900">
+        <p>&copy; 2026 NayePankh Foundation. Amplifying practical student narratives daily.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
